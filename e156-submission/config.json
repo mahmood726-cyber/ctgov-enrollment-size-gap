@@ -1,0 +1,57 @@
+{
+  "title": "CT.gov Enrollment-Size Gap",
+  "slug": "ctgov-enrollment-size-gap",
+  "author": "Mahmood Ahmad",
+  "date": "2026-03-29",
+  "path": "C:\\Projects\\ctgov-enrollment-size-gap",
+  "type": "methods",
+  "primary_estimand": "2-year no-results rate across enrollment-size buckets among eligible older CT.gov studies",
+  "summary": "A standalone E156 project on how enrollment size maps onto older-study visibility, ghost protocols, and sponsor-class contrasts.",
+  "body": "How much of ClinicalTrials.gov hiddenness tracks trial enrollment size once older closed interventional studies are grouped into comparable size buckets? We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and binned them by recorded enrollment. The project compares two-year no-results rates, ghost-protocol rates, full visibility, and sponsor-class contrasts across enrollment buckets from 1-50 through 5,001+ participants. Studies enrolling 1 to 50 participants showed a 73.2 percent no-results rate and a 47.6 percent ghost-protocol rate. Studies enrolling 1,001 to 5,000 participants fell to 62.4 percent no results and 18.7 percent ghost protocols, while large OTHER-sponsored studies still remained highly obscured. Trial scale therefore matters, but size alone does not erase sponsor-driven reporting debt within the public registry surface. That pattern persists across tiny studies and surprisingly large nonindustry backlogs alike. Enrollment is registry-recorded and can be missing, estimated, or misclassified, so these buckets describe visible scale rather than adjudicated participant counts.",
+  "sentences": [
+    {
+      "role": "Question",
+      "text": "How much of ClinicalTrials.gov hiddenness tracks trial enrollment size once older closed interventional studies are grouped into comparable size buckets?"
+    },
+    {
+      "role": "Dataset",
+      "text": "We analysed 249,507 eligible older closed interventional studies from the March 29, 2026 full-registry snapshot and binned them by recorded enrollment."
+    },
+    {
+      "role": "Method",
+      "text": "The project compares two-year no-results rates, ghost-protocol rates, full visibility, and sponsor-class contrasts across enrollment buckets from 1-50 through 5,001+ participants."
+    },
+    {
+      "role": "Primary result",
+      "text": "Studies enrolling 1 to 50 participants showed a 73.2 percent no-results rate and a 47.6 percent ghost-protocol rate."
+    },
+    {
+      "role": "Secondary result",
+      "text": "Studies enrolling 1,001 to 5,000 participants fell to 62.4 percent no results and 18.7 percent ghost protocols, while large OTHER-sponsored studies still remained highly obscured."
+    },
+    {
+      "role": "Interpretation",
+      "text": "Trial scale therefore matters, but size alone does not erase sponsor-driven reporting debt within the public registry surface. That pattern persists across tiny studies and surprisingly large nonindustry backlogs alike."
+    },
+    {
+      "role": "Boundary",
+      "text": "Enrollment is registry-recorded and can be missing, estimated, or misclassified, so these buckets describe visible scale rather than adjudicated participant counts."
+    }
+  ],
+  "notes": {
+    "app": "CT.gov Enrollment-Size Gap dashboard",
+    "data": "249,507 eligible older closed interventional studies grouped into enrollment-size buckets",
+    "code": "https://github.com/mahmood726-cyber/ctgov-enrollment-size-gap",
+    "doi": "",
+    "version": "1.0.0",
+    "date": "2026-03-29",
+    "validation": "FULL REGISTRY RUN"
+  },
+  "affiliation": "Tahir Heart Institute",
+  "email": "author@example.com",
+  "references": [
+    "ClinicalTrials.gov API v2. National Library of Medicine. Accessed March 29, 2026.",
+    "Zarin DA, Tse T, Williams RJ, Carr S. Trial reporting in ClinicalTrials.gov. N Engl J Med. 2016;375(20):1998-2004.",
+    "DeVito NJ, Bacon S, Goldacre B. Compliance with legal requirement to report clinical trial results on ClinicalTrials.gov: a cohort study. Lancet. 2020;395(10221):361-369."
+  ]
+}
