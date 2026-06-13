@@ -3,7 +3,7 @@
   "slug": "ctgov-enrollment-size-gap",
   "author": "Mahmood Ahmad",
   "date": "2026-03-29",
-  "path": "C:\\Projects\\ctgov-analyses/ctgov-enrollment-size-gap",
+  "path": "https://github.com/mahmood726-cyber/ctgov-enrollment-size-gap",
   "type": "methods",
   "primary_estimand": "2-year no-results rate across enrollment-size buckets among eligible older CT.gov studies",
   "summary": "A standalone E156 project on how enrollment size maps onto older-study visibility, ghost protocols, and sponsor-class contrasts.",
